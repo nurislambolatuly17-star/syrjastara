@@ -1,0 +1,75 @@
+/* Единственное место с цветами интерфейса. Значения — из design/web/tokens.css.
+   Вместо [data-theme] — классы: ThemeProvider вешает один из них на корень
+   приложения. Так тема не зависит от системной и одинаково работает
+   на iOS, Android и в браузере. По умолчанию включена тёмная. */
+.theme-light {
+  --bg:#f2f3f5;
+  --surface:#ffffff;
+  --surface-2:#eceef1;
+  --surface-3:#e1e4e8;
+  --border:#e1e4e8;
+  --ink:#111418;
+  --muted:#5b6472;
+  --subtle:#8a93a0;
+  --brand:#11803c;
+  --brand-vivid:#22b04b;
+  --on-brand:#ffffff;
+  --brand-tint:#ddf6e6;
+  --brand-ink:#0b6e33;
+  --event:#1870d0;
+  --event-tint:#e3f0ff;
+  --event-ink:#1565c0;
+  --job:#f5821f;
+  --job-tint:#fff1e3;
+  --job-ink:#b4530a;
+  --grant:#8b5cf6;
+  --grant-tint:#ede9fe;
+  --grant-ink:#6d28d9;
+  --news:#14b8a6;
+  --news-tint:#ccfbf1;
+  --news-ink:#0f766e;
+  --danger:#d42a45;
+  --on-danger:#ffffff;
+  --danger-tint:#ffe4e6;
+  --danger-ink:#be123c;
+  --silver:#8a9099;
+  --night:#111111;
+  --on-night:#f5f5f5;
+  --focus:#1565c0;
+}
+
+.theme-dark {
+  --bg:#1a1a1a;
+  --surface:#262626;
+  --surface-2:#303030;
+  --surface-3:#3a3a3a;
+  --border:#363636;
+  --ink:#f5f5f5;
+  --muted:#a3a3a3;
+  --subtle:#6e6e6e;
+  --brand:#3ccf7a;
+  --brand-vivid:#2fbf5f;
+  --on-brand:#06240f;
+  --brand-tint:#173322;
+  --brand-ink:#86f0ac;
+  --event:#1e8cf0;
+  --event-tint:#14263b;
+  --event-ink:#7cb8ff;
+  --job:#f5821f;
+  --job-tint:#3a2410;
+  --job-ink:#ffb066;
+  --grant:#a78bfa;
+  --grant-tint:#2a2142;
+  --grant-ink:#c4b5fd;
+  --news:#2dd4bf;
+  --news-tint:#0f2e2b;
+  --news-ink:#5eead4;
+  --danger:#d42a45;
+  --on-danger:#ffffff;
+  --danger-tint:#3a1720;
+  --danger-ink:#ff8a9b;
+  --silver:#c9cdd2;
+  --night:#111111;
+  --on-night:#f5f5f5;
+  --focus:#7cb8ff;
+}
